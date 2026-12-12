@@ -1,11 +1,13 @@
 <p align="center">
-  <img src="docs/assets/banner.png" alt="Fernando Rodríguez — Personal Portfolio" width="100%">
+  <a href="https://fernandorodriguezrada.github.io/portfolio/">
+    <img src="docs/assets/banner.png" alt="Fernando Rodríguez — Frontend Developer Portfolio" width="100%">
+  </a>
 </p>
 
 <p align="center">
+  <a href="https://fernandorodriguezrada.github.io/portfolio/"><strong>Live Portfolio ↗</strong></a> ·
   <a href="#preview">Preview</a> ·
   <a href="#overview">Overview</a> ·
-  <a href="#structure">Structure</a> ·
   <a href="#local-development">Local development</a> ·
   <a href="#design-system">Design system</a>
 </p>
