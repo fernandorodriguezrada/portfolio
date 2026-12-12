@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://fernandorodriguezrada.github.io/portfolio/">
-    <img src="docs/assets/banner.png" alt="Fernando Rodríguez — Frontend Developer Portfolio" width="100%">
+    <img src="docs/assets/banner-hero.png" alt="Fernando Rodríguez — Frontend Developer Portfolio" width="100%">
   </a>
 </p>
 
